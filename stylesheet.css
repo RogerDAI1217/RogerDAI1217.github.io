@@ -132,3 +132,8 @@ h2 {
 span.highlight {
   background-color: #ffffd0;
 }
+
+span.award {
+  color: #B83A4B;
+  font-weight: bold;
+}
